@@ -1,8 +1,10 @@
 import streamlit as st
-import time
+from groq import Groq
 
 st.title("hello !")
 st.write("any")
 st.text_input(label="Enter your name:")
-time.sleep(5)
-st.write("aaa")
+
+key = "gsk-892782"
+
+model="gemini-neon"
